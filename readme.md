@@ -9,7 +9,7 @@ The models were trained to classify the digits 0 and 1 from the MNIST dataset, u
 
 ## Repository Structure
 * `QCNN_Noise_Ablation_Final.ipynb`: The primary, documented notebook containing the circuit architecture, custom noise models, training loops, and evaluation metrics.
-* `results/`: Contains high-resolution Matplotlib visualizations of the training loss, validation accuracy, and the final low-noise ablation study.
+* `results/`: Contains high-resolution Matplotlib visualizations of the training loss, validation accuracy, and the final low-noise ablation study. Also includes poster detailing and discussing the results. 
 * `data/`: Contains the saved PyTorch `.pth` state dictionaries for the trained models in subfolders, along with data collected in a `.npz` file. Also contains the train / test / validation data in `.npz` files. 
 * `Archive_Working_Notebook.ipynb`: The raw, unedited development notebook containing complete trial histories.
 
